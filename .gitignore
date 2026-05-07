@@ -1,0 +1,5 @@
+# Intermediate HTML used to generate PDFs
+*.html
+
+# macOS
+.DS_Store
